@@ -7,7 +7,7 @@ if balance <0:
 raise ValueError("Opening balance cannot be negative")
 
 self. _owner ="Juan" 
-self. _balance =balance 
+self. _balance = balance 
 
 
 def get_balance(self):
